@@ -184,7 +184,7 @@
     document.querySelector('form').addEventListener('change', () => {
       const packed = updateCount();
       try {
-        localStorage.setItem('carry-on:packed', JSON.stringify(packed));
+        localStorage.setItem('carry-on:packedItems', JSON.stringify(packed));
         message.className = '';
         message.textContent = 'Saved';
       } catch {
