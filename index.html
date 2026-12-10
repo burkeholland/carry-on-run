@@ -173,7 +173,7 @@
     }
 
     try {
-      const saved = JSON.parse(localStorage.getItem('carry-on:packedItems') ?? '[]');
+      const saved = JSON.parse(localStorage.getItem('carry-on:packed') ?? '[]');
       for (const item of items) item.checked = saved.includes(item.value);
       updateCount();
     } catch {
